@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roper's Jewelers — May 2026 Content Calendar</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    font-size: 11px;
+    color: #232323;
+    background: #f9f9f7;
+    padding: 40px 32px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  .doc-header {
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #CF1F60;
+  }
+
+  .doc-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #232323;
+    margin-bottom: 4px;
+  }
+
+  .doc-sub {
+    font-size: 11px;
+    color: #888;
+    font-weight: 400;
+  }
+
+  .copy-month-bar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 24px;
+  }
+
+  .week-block { margin-bottom: 36px; }
+
+  .week-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    gap: 12px;
+  }
+
+  .week-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: #CF1F60;
+    line-height: 1.2;
+  }
+
+  .post-block {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 14px 16px;
+    background: #ffffff;
+    border: 1px solid #e8e6e0;
+    border-radius: 8px;
+  }
+
+  .post-check {
+    flex-shrink: 0;
+    width: 15px;
+    height: 15px;
+    border: 1.5px solid #888;
+    border-radius: 2px;
+    margin-top: 1px;
+    background: #fff;
+    cursor: pointer;
+    accent-color: #CF1F60;
+  }
+
+  .post-content { flex: 1; min-width: 0; }
+
+  .post-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #232323;
+    margin-bottom: 6px;
+    line-height: 1.4;
+  }
+
+  .post-caption {
+    font-size: 11px;
+    font-weight: 400;
+    color: #232323;
+    line-height: 1.7;
+    margin-bottom: 6px;
+    white-space: pre-wrap;
+  }
+
+  .post-hashtags {
+    font-size: 11px;
+    font-weight: 400;
+    color: #232323;
+    line-height: 1.6;
+    margin-bottom: 4px;
+  }
+
+  .post-url {
+    font-size: 11px;
+    font-weight: 400;
+    color: #232323;
+    text-decoration: underline;
+    line-height: 1.6;
+    display: block;
+    word-break: break-all;
+  }
+
+  .post-source {
+    font-size: 10px;
+    font-style: italic;
+    color: #888;
+    line-height: 1.5;
+    margin-top: 4px;
+  }
+
+  .copy-btn {
+    flex-shrink: 0;
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    color: #CF1F60;
+    background: #fff;
+    border: 1px solid #CF1F60;
+    border-radius: 5px;
+    padding: 4px 10px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.15s, color 0.15s;
+    align-self: flex-start;
+  }
+  .copy-btn:hover { background: #CF1F60; color: #fff; }
+  .copy-btn.copied { background: #1D9E75; border-color: #1D9E75; color: #fff; }
+
+  .week-copy-btn {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    color: #CF1F60;
+    background: #fff;
+    border: 1px solid #CF1F60;
+    border-radius: 5px;
+    padding: 5px 12px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.15s, color 0.15s;
+  }
+  .week-copy-btn:hover { background: #CF1F60; color: #fff; }
+  .week-copy-btn.copied { background: #1D9E75; border-color: #1D9E75; color: #fff; }
+
+  .month-copy-btn {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #fff;
+    background: #CF1F60;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 20px;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .month-copy-btn:hover { opacity: 0.88; }
+  .month-copy-btn.copied { background: #1D9E75; }
+
+  hr.week-divider {
+    border: none;
+    border-top: 1px solid #e8e6e0;
+    margin: 32px 0;
+  }
+</style>
+</head>
+<body>
+
+<div class="doc-header">
+  <div class="doc-title">Roper's Jewelers — May 2026</div>
+  <div class="doc-sub">Content Calendar · 12 Posts · 4 Weeks</div>
+</div>
+
+<div class="copy-month-bar">
+  <button class="month-copy-btn" onclick="copyMonth(this)">Copy Entire Month</button>
+</div>
+
+<!-- ── WEEK 1 ── -->
+<div class="week-block" data-week="1">
+  <div class="week-header">
+    <div class="week-title">Week 1 | May 4 – 10</div>
+    <button class="week-copy-btn" onclick="copyWeek(1, this)">Copy Week 1</button>
+  </div>
+
+  <div class="post-block" data-post="wk1p1">
+    <input type="checkbox" class="post-check">
+    <div class="post-content">
+      <div class="post-label">Product Spotlight — Heirloom-Inspired Pieces for Mom</div>
+      <div class="post-caption">Some pieces are chosen for now. Others are chosen for the years ahead. We carry jewelry built with that kind of intention — classic diamonds, timeless gold, craftsmanship that holds its character over decades. The kind of Mother's Day gift she wears often, then passes on eventually. ✨</div>
+      <div class="post-hashtags">#RopersJewelers #AuburnCA #MothersDayGifts #HeirloomJewelry #FineJewelry #JewelryForMom #TimelessGifts #SacramentoJewelry</div>
+    </div>
+    <button class="copy-btn" onclick="copyPost('wk1p1', this)">Copy</button>
+  </div>
+
+  <div class="post-block" data-post="wk1p2">
+    <input type="checkbox" class="post-check">
+    <div class="post-content">
+      <div class="post-label">Lifestyle — Gifting Something That Lasts</div>
+      <div class="post-caption">There's a quiet moment when she opens the box and understands this is something she'll wear for years — not just today. That's the gift worth giving. Peggy and the team are here to help you find a piece that actually means something. 💛</div>
+      <div class="post-hashtags">#RopersJewelers #MothersDay2026 #GiftingMoments #MeaningfulGifts #AuburnCA #JewelryGifts #FamilyOwned #HometownJeweler</div>
+    </div>
+    <button class="copy-btn" onclick="copyPost('wk1p2', this)">Copy</button>
+  </div>
+
+  <div class="post-block" data-post="wk1p3">
+    <input type="checkbox" class="post-check">
+    <div class="post-content">
+      <div class="post-label">Jewelry Care Tip #5 — Schedule Annual Professional Inspections</div>
+      <div class="post-caption">Jewelry Care Tip #5: Bring your fine jewelry in once a year for a professional inspection. Prongs loosen, settings shift, clasps wear — small issues that become expensive if they go unnoticed. We offer complimentary inspections to keep your pieces secure. ✨</div>
+      <div class="post-hashtags">#JewelryCareTips #RopersJewelers #AuburnCA #JewelryInspection #FineJewelryCare #ProtectYourPieces #JewelryMaintenance #HometownJeweler</div>
+    </div>
+    <button class="copy-btn" onclick="copyPost('wk1p3', this)">Copy</button>
+  </div>
+</div>
+
+<hr class="week-divider">
+
+<!-- ── WEEK 2 ── -->
+<div class="week-block" data-week="2">
+  <div class="week-header">
+    <div class="week-title">Week 2 | May 11 – 17</div>
+    <button class="week-copy-btn" onclick="copyWeek(2, this)">Copy Week 2</button>
+  </div>
+
+  <div class="post-block" data-post="wk2p1">
+    <input type="checkbox" class="post-check">
+    <div class="post-content">
+      <div class="post-label">Customer Review — Jeff M</div>
+      <div class="post-caption">Jeff M recently shared a 5-star experience and took the time to recognize Peggy by name. That kind of trust is built over years of steady care and real craftsmanship. Stop by either location and experience the difference for yourself.</div>
+      <div class="post-hashtags">#RopersJewelers #CustomerLove #AuburnCA #FiveStarService #PeggyAtRopers #JewelryExperience #HometownJeweler #SacramentoJewelry</div>
+      <a class="post-url" href="https://maps.app.goo.gl/rvvqk8qKwVaTaBUU9">https://maps.app.goo.gl/rvvqk8qKwVaTaBUU9</a>
+      <div class="post-source">Jeff M — Google Maps, April 2026</div>
+    </div>
+    <button class="copy-btn" onclick="copyPost('wk2p1', this)">Copy</button>
+  </div>
+
+  <div class="post-block" data-post="wk2p2">
+    <input type="checkbox" class="post-check">
+    <div class="post-content">
+      <div class="post-label">Staff Pick — Peridot & Diamond Drop Earrings</div>
+      <div class="post-caption">This month's staff pick: our Peridot and Diamond Drop Earrings. The vivid green catches light at every angle, and the drop design moves beautifully with the wearer. Refined enough for a dinner out, easy enough for an everyday lift. ✨</div>
+      <div class="post-hashtags">#RopersJewelers #StaffPick #PeridotEarrings #DiamondEarrings #FineJewelry #AuburnCA #GreenGemstones #SpringJewelry</div>
+    </div>
+    <button class="copy-btn" onclick="copyPost('wk2p2', this)">Copy</button>
+  </div>
+
+  <div class="post-block" data-post="wk2p3">
+    <input type="checkbox" class="post-check">
+    <div class="post-content">
+      <div class="post-label">Lashbrook Feature — Gibeon Meteorite & Cobalt Chrome Band</div>
+      <div class="post-caption">This Lashbrook band is built around a piece of Gibeon meteorite — roughly 4 billion years old, originally recovered in Namibia. Set into cobalt chrome, which is whiter than platinum and nearly indestructible, with a warm hardwood sleeve inside. A ring that tells its story without saying a word. 💍</div>
+      <div class="post-hashtags">#RopersJewelers #LashbrookDesigns #MeteoriteRing #MensWeddingBand #UniqueWeddingBands #CobaltChrome #ModernWeddingRings #AuburnCA</div>
+    </div>
+    <button class="copy-btn" onclick="copyPost('wk2p3', this)">Copy</button>
+  </div>
+</div>
+
+<hr class="week-divider">
+
+<!-- ── WEEK 3 ── -->
+<div class="week-block" data-week="3">
+  <div class="week-header">
+    <div class="week-title">Week 3 | May 18 – 24</div>
+    <button class="week-copy-btn" onclick="copyWeek(3, this)">Copy Week 3</button>
+  </div>
+
+  <div class="post-block" data-post="wk3p1">
+    <input type="checkbox" class="post-check">
+    <div class="post-content">
+      <div class="post-label">FAQ — Do You Design Custom Jewelry?</div>
+      <div class="post-caption">Do you design custom jewelry at Roper's?
+
+Yes — and it's one of the things we love most. Whether you're reimagining an heirloom or starting from scratch, the process moves from conversation to sketches, to a 3D rendering, to a wax model, then the final piece. You stay involved at every step, so what you take home feels exactly right.</div>
+      <div class="post-hashtags">#RopersJewelers #CustomJewelry #CustomDesign #AuburnCA #HeirloomRedesign #BespokeJewelry #OneOfAKind #JewelryDesign</div>
+    </div>
+    <button class="copy-btn" onclick="copyPost('wk3p1', this)">Copy</button>
+  </div>
+
+  <div class="post-block" data-post="wk3p2">
+    <input type="checkbox" class="post-check">
+    <div class="post-content">
+      <div class="post-label">Lifestyle — Celebrating the Graduate</div>
+      <div class="post-caption">A graduation marks the before-and-after of an entire chapter. Fine jewelry made to last — a delicate chain, a simple diamond pendant, a pair of classic studs — becomes the piece they wear on the first day of their first job and a decade from now. 🎓</div>
+      <div class="post-hashtags">#RopersJewelers #GraduationGifts #ClassOf2026 #AuburnCA #MeaningfulGifts #FineJewelry #MilestoneMoments #JewelryForHer</div>
+    </div>
+    <button class="copy-btn" onclick="copyPost('wk3p2', this)">Copy</button>
+  </div>
+
+  <div class="post-block" data-post="wk3p3">
+    <input type="checkbox" class="post-check">
+    <div class="post-content">
+      <div class="post-label">Product Spotlight — Oval Peridot Ring</div>
+      <div class="post-caption">Our Oval Peridot Ring: a bright, confident stone in a refined setting. Peridot catches sunlight like few other gems — a clean, vivid green that elevates even the simplest outfit. A statement piece you'll reach for often. ✨</div>
+      <div class="post-hashtags">#RopersJewelers #PeridotRing #OvalCut #FineJewelry #AuburnCA #GreenGemstones #StatementRing #SpringJewelry</div>
+    </div>
+    <button class="copy-btn" onclick="copyPost('wk3p3', this)">Copy</button>
+  </div>
+</div>
+
+<hr class="week-divider">
+
+<!-- ── WEEK 4 ── -->
+<div class="week-block" data-week="4">
+  <div class="week-header">
+    <div class="week-title">Week 4 | May 25 – 31</div>
+    <button class="week-copy-btn" onclick="copyWeek(4, this)">Copy Week 4</button>
+  </div>
+
+  <div class="post-block" data-post="wk4p1">
+    <input type="checkbox" class="post-check">
+    <div class="post-content">
+      <div class="post-label">Blog Feature — Birthstone Jewelry in Dazzling Colors for Fresh Spring Style</div>
+      <div class="post-caption">Spring is when color finally leads, and birthstone jewelry does it with intention. Each stone carries its own tone — soft pastels, vivid greens, deep blues — making it easy to find something that feels personal. We put together a guide to help you explore what stands out right now.</div>
+      <div class="post-hashtags">#RopersJewelers #BirthstoneJewelry #SpringJewelry #AuburnCA #ColorfulJewelry #FineJewelry #JewelryStyle #HometownJeweler</div>
+      <a class="post-url" href="https://ropersjewelers.com/jewelry/birthstone-jewelry-in-dazzling-colors-for-fresh-spring-style/">https://ropersjewelers.com/jewelry/birthstone-jewelry-in-dazzling-colors-for-fresh-spring-style/</a>
+    </div>
+    <button class="copy-btn" onclick="copyPost('wk4p1', this)">Copy</button>
+  </div>
+
+  <div class="post-block" data-post="wk4p2">
+    <input type="checkbox" class="post-check">
+    <div class="post-content">
+      <div class="post-label">Product Spotlight — Pear Sapphire Ring</div>
+      <div class="post-caption">Our Pear Sapphire Ring: a vivid blue stone in a distinctly elegant cut. Sapphires sit at 9 on the Mohs scale, which means this one wears beautifully every day without needing to be precious about it. Works as an anniversary piece, a right-hand statement, or an alternative engagement stone. ✨</div>
+      <div class="post-hashtags">#RopersJewelers #SapphireRing #PearCut #FineJewelry #AuburnCA #BlueSapphire #StatementRing #AnniversaryGift</div>
+    </div>
+    <button class="copy-btn" onclick="copyPost('wk4p2', this)">Copy</button>
+  </div>
+
+  <div class="post-block" data-post="wk4p3">
+    <input type="checkbox" class="post-check">
+    <div class="post-content">
+      <div class="post-label">Lifestyle — The Art of Layering</div>
+      <div class="post-caption">Summer's coming, and with it the return of layered chains — different lengths, different metals, one statement piece to ground the whole look. The trick isn't matching; it's balance. Stop by either location and we'll help you see how your pieces play together. ✨</div>
+      <div class="post-hashtags">#RopersJewelers #LayeredJewelry #SummerStyle #AuburnCA #JewelryLayering #FineJewelry #EverydayJewelry #SacramentoStyle</div>
+    </div>
+    <button class="copy-btn" onclick="copyPost('wk4p3', this)">Copy</button>
+  </div>
+</div>
+
+<script>
+const FONT   = "'Plus Jakarta Sans', Arial, sans-serif";
+const ACCENT = "#CF1F60";
+
+function getPostHtml(id) {
+  const block = document.querySelector(`[data-post="${id}"]`);
+  if (!block) return '';
+  const label    = block.querySelector('.post-label')?.innerText    || '';
+  const caption  = block.querySelector('.post-caption')?.innerText  || '';
+  const hashtags = block.querySelector('.post-hashtags')?.innerText || '';
+  const urlEl    = block.querySelector('.post-url');
+  const urlText  = urlEl?.innerText || '';
+  const urlHref  = urlEl?.href      || '';
+
+  let inner  = `<span style="font-family:${FONT};font-size:11pt;font-weight:700;color:#232323;">${label}</span><br>`;
+  inner     += `<span style="font-family:${FONT};font-size:11pt;font-weight:400;color:#232323;">${caption.replace(/\n/g,'<br>')}</span><br>`;
+  inner     += `<span style="font-family:${FONT};font-size:11pt;font-weight:400;color:#232323;">${hashtags}</span>`;
+  if (urlText) {
+    inner   += `<br><a href="${urlHref}" style="font-family:${FONT};font-size:11pt;font-weight:400;color:#232323;text-decoration:underline;">${urlText}</a>`;
+  }
+  return `<ul style="list-style:none;padding:0;margin:0 0 8pt 0;">` +
+         `<li data-checked="false" style="margin-bottom:12pt;">${inner}</li></ul>`;
+}
+
+function getWeekHtml(weekNum) {
+  const block = document.querySelector(`[data-week="${weekNum}"]`);
+  if (!block) return '';
+  const title = block.querySelector('.week-title')?.innerText || '';
+  let html = `<h2 style="font-family:${FONT};font-size:17pt;font-weight:700;color:${ACCENT};margin:0 0 12pt 0;">${title}</h2>`;
+  block.querySelectorAll('.post-block').forEach(p => { html += getPostHtml(p.dataset.post); });
+  return html;
+}
+
+function getMonthHtml() {
+  let html = '';
+  document.querySelectorAll('.week-block').forEach(w => {
+    html += getWeekHtml(w.dataset.week);
+  });
+  return html;
+}
+
+async function copyRich(html, btn) {
+  try {
+    const blob = new Blob([html], { type: 'text/html' });
+    await navigator.clipboard.write([new ClipboardItem({ 'text/html': blob })]);
+  } catch {
+    await navigator.clipboard.writeText(html.replace(/<[^>]+>/g,''));
+  }
+  flashBtn(btn);
+}
+
+function flashBtn(btn) {
+  btn.classList.add('copied');
+  const orig = btn.innerText;
+  btn.innerText = 'Copied!';
+  setTimeout(() => { btn.classList.remove('copied'); btn.innerText = orig; }, 1800);
+}
+
+function copyPost(id, btn)  { copyRich(getPostHtml(id), btn); }
+function copyWeek(num, btn) { copyRich(getWeekHtml(num), btn); }
+function copyMonth(btn)     { copyRich(getMonthHtml(), btn); }
+</script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+=======================================================
+FILE 3 — STATE LOG
+Roper's Jewelers
+=======================================================
+This file changes every month. Claude outputs an
+updated version after each run. Replace this file
+with the new one before your next session.
+=======================================================
+
+
+TARGET MONTH: June 2026
+
+-------------------------------------------------------
+JEWELRY CARE TIP — USE TIP #: 6
+
+Tips used so far:
+- Tip 1: Clean with mild soap and warm water
+- Tip 2: Apply lotions and perfumes before jewelry
+- Tip 3: Remove rings before workouts and gardening
+- Tip 4: Store pieces in individual soft pouches
+  or compartments to prevent scratching and tangling
+- Tip 5: Schedule annual professional inspections
+  (prongs, settings, clasps — catch issues early)
+
+-------------------------------------------------------
+CUSTOMER REVIEWS USED:
+- Kristen (Google Maps, March 2026)
+- RebEsty — St. Michael heirloom, Peggy designed
+  custom gold frame (Google Maps, April 2026)
+- Jeff M — Peggy praised for knowledge, attentiveness,
+  craftsmanship (Google Maps, May 2026)
+
+-------------------------------------------------------
+STAFF PICKS USED:
+- Jan 2026: Blue topaz and diamond pendant
+- Feb 2026: Tree of Life pendant
+- Mar 2026: Classic gold hoop earrings
+- Apr 2026: Lab-created alexandrite stud earrings
+- May 2026: Peridot and Diamond Drop Earrings ($975)
+
+-------------------------------------------------------
+FAQs USED:
+- Jan 2026: Jewelry appraisals
+- Feb 2026: Cleaning and inspection
+- Mar 2026: Estate evaluations
+- Apr 2026: Layaway program
+- May 2026: Custom jewelry design process
+
+-------------------------------------------------------
+PRODUCTS AND FEATURES USED:
+- Aquamarine and diamond pendant (Mar 2026)
+- Lashbrook — general bands feature (Jan + Mar 2026)
+- Lashbrook — Damascus steel tight weave 8mm (Apr 2026)
+- Everyday diamond studs (Mar 2026)
+- Gold hoop earrings — staff pick (Mar 2026)
+- Lab-created alexandrite studs — staff pick (Apr 2026)
+- Diamond butterfly necklace (Apr 2026)
+- Heirloom-inspired category spotlight (May 2026)
+- Peridot and Diamond Drop Earrings — staff pick (May 2026)
+- Lashbrook — Gibeon Meteorite in Cobalt Chrome with
+  hardwood sleeve (May 2026)
+- Oval Peridot Ring — $1,049 (May 2026)
+- Pear Sapphire Ring — $1,039 (May 2026)
+
+-------------------------------------------------------
+BLOG ARTICLES USED:
+- "Birthstone Jewelry in Dazzling Colors for Fresh Spring Style"
+  https://ropersjewelers.com/jewelry/birthstone-jewelry-in-dazzling-colors-for-fresh-spring-style/
+  (Apr 2026 — Week 4 Post 1)
+  NOTE: This was a birthstone article and should not
+  have been used — flag for correction on next audit.
+- "How to Clean and Care for Your Jewelry at Home"
+  https://ropersjewelers.com/jewelry/how-to-clean-and-care-for-your-jewelry-at-home/
+  (May 2026 — Week 4 Post 1)
+
+-------------------------------------------------------
+UPCOMING OCCASIONS — JUNE 2026:
+- Father's Day (June 21) — primary occasion
+- Early summer — travel, weddings, outdoor events
+- Wedding season peak
+- June brides / anniversary season
+
+-------------------------------------------------------
+
+
+=======================================================
+END OF FILE 3 — ROPER'S JEWELERS
+Last updated: May 2026 run
+Replace this file after every monthly session.
+=======================================================

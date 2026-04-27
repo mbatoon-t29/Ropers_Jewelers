@@ -1,0 +1,132 @@
+=======================================================
+FILE 2 — CLIENT PROFILE
+Roper's Jewelers
+=======================================================
+Update this file when: a source URL changes, standing
+rules shift, or styled shoot tags are updated.
+Paste alongside File 1 and File 3 each month.
+=======================================================
+
+
+=======================================================
+PROFILE
+=======================================================
+Business:     Roper's Jewelers
+Instagram:    @roperjeweler
+Website:      https://ropersjewelers.com
+Location:     Auburn / Sacramento, CA area
+Brand voice:  Warm, polished, approachable. Never salesy.
+              Reads like a knowledgeable friend, not an ad.
+              Short, specific, confident.
+
+
+=======================================================
+SOURCE URLs
+=======================================================
+Reviews (Google Maps):
+  https://maps.app.goo.gl/rvvqk8qKwVaTaBUU9
+
+Reviews (Yelp):
+  https://www.yelp.com/biz/ropers-jewelers-auburn-2
+
+Blog repository:
+  https://ropersjewelers.com/jewelry/news/
+
+FAQ page:
+  https://ropersjewelers.com/jewelry/faq/
+
+Shop / products:
+  https://ropersjewelers.com/jewelry/jewelry-shop-online/
+
+Brand feature (Lashbrook):
+  https://lashbrookdesigns.com/
+
+Custom campaign:
+  [empty — add URL here when a campaign is active]
+
+
+=======================================================
+GOOGLE IDs
+=======================================================
+Google Doc ID:
+  1mTxqDh08ugHf6t764Fk7OAtJ3XRO2dPBz5DmWtpmozg
+
+Google Sheet ID:
+  14yY8SDcj4Ux9QFsHyrwaYsbsWk9cWPNVtRfWAcpmu7c
+
+
+=======================================================
+ZONE 1 — PERMANENT STANDING RULES
+=======================================================
+
+LASHBROOK FEATURE
+- Include one Lashbrook post every month without fail
+- Feature a specific product with material + design details
+- Pull a real product from: https://lashbrookdesigns.com/
+- Tone: bold, modern, confident. Stands out without
+  trying too hard. For someone who wants a ring that
+  tells a story without saying a word.
+
+JEWELRY CARE TIP SERIES
+- Continue the numbered series every month
+- Pick up at the tip number listed in File 3
+- One actionable tip per post. Warm and brief.
+- Never repeat a tip already listed in File 3
+
+CUSTOMER REVIEWS
+- Use only the review provided at the start of the session
+  (screenshot or pasted text from you)
+- Never invent, paraphrase, or alter the review
+- Write a warm 1–2 sentence intro, then include the
+  full review text unedited
+- Mention staff members by name if they appear in review
+
+STAFF PICK
+- One per month. Feature a specific product.
+- Never repeat a staff pick listed in File 3
+- Pull from shop URL if no product is specified
+
+BLOG FEATURE
+- Use the most recent blog post that is NOT a birthstone
+  article. Pull from blog repository URL.
+- If no suitable post exists, replace with a Lifestyle post
+
+FAQ
+- Max 1 per month
+- Must be a real, specific FAQ about Roper's services
+- Pull from FAQ page URL
+- Never repeat an FAQ listed in File 3
+
+NO BIRTHSTONE POSTS EVER
+- Do not feature birthstones as a post topic under
+  any framing, even if the blog article covers them
+
+
+=======================================================
+STYLED SHOOT TAGS
+=======================================================
+Paste verbatim at the bottom of every Google Doc export.
+
+VENUE | Gold Hill Gardens @goldhillgardensca
+PHOTOGRAPHER | Kelly Marie Photography @_kellymariephotography
+EVENT PLANNING | Simple Country Weddings @simplecountryweddings
+FLORIST | Hillside Blooms @hillsidebloomsfloristry
+MODELS | Chef Minnie Nguyen + Trinh Le @chefminnienguyen
+CALLIGRAPHY | KJ Lettering @_kjlettering
+CAKE | The Vegan Cake Shop @vegancakeshop
+HMUA | All Dolled Up Beauty + Bridal @alldolledup_norcal
+BRIDAL GOWNS | Ellis Blake Bridal @ellisblakebridal
+GOWN DESIGNER | Evie Young @evieyoungbridal
+SUIT | Tuxedo Den Bespoke @tuxedodenca
+JEWELRY | Ropers Jewelers @roperjeweler
+FABRIC & CHANDELIERS | It's All In The Details @itsallinthedetails1
+Cartier Mirrored Table & Sofas | Sacramento Event Co. @sacramentoeventco
+Custom Seating & Pedestals | Petite Events Co. @petiteeventco
+Champagne Glasses | Stella & Co. @stellacoevents
+China & Napkins | Celebrations Party Rentals @celebrationseventrentals
+
+
+=======================================================
+END OF FILE 2 — ROPER'S JEWELERS
+Last updated: April 2026
+=======================================================

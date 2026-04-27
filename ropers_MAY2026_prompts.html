@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roper's Jewelers — May 2026 Image Prompts</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    font-size: 11px;
+    color: #232323;
+    background: #f9f9f7;
+    padding: 40px 32px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .doc-header {
+    margin-bottom: 28px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #CF1F60;
+  }
+
+  .doc-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #232323;
+    margin-bottom: 4px;
+  }
+
+  .doc-sub { font-size: 11px; color: #888; }
+
+  .instructions {
+    background: #ffffff;
+    border: 1px solid #D3D1C7;
+    border-left: 3px solid #CF1F60;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-bottom: 28px;
+    font-size: 11px;
+    color: #5F5E5A;
+    line-height: 1.7;
+  }
+
+  .instructions strong { color: #232323; }
+
+  .prompt-block {
+    background: #ffffff;
+    border: 1px solid #D3D1C7;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    overflow: hidden;
+  }
+
+  .prompt-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 16px;
+    background: #1A2B4A;
+    gap: 12px;
+  }
+
+  .prompt-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .prompt-ref {
+    font-size: 11px;
+    font-weight: 700;
+    color: #f4a0bc;
+    font-family: 'Courier New', monospace;
+  }
+
+  .prompt-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: #ffffff;
+  }
+
+  .workflow-pill {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    color: #ffffff;
+    white-space: nowrap;
+  }
+
+  .copy-prompt-btn {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    color: #CF1F60;
+    background: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 12px;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: background 0.15s, color 0.15s;
+  }
+  .copy-prompt-btn:hover { background: #CF1F60; color: #fff; }
+  .copy-prompt-btn.copied { background: #1D9E75; color: #fff; }
+
+  .file-refs {
+    display: flex;
+    gap: 16px;
+    padding: 8px 16px;
+    background: #f3f4f6;
+    border-bottom: 1px solid #D3D1C7;
+    flex-wrap: wrap;
+  }
+
+  .file-ref-item {
+    font-size: 10px;
+    color: #5F5E5A;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .file-ref-label {
+    font-weight: 700;
+    color: #232323;
+    text-transform: uppercase;
+    font-size: 9px;
+    letter-spacing: 0.04em;
+  }
+
+  .file-ref-name {
+    font-family: 'Courier New', monospace;
+    font-size: 10px;
+    color: #1A2B4A;
+    font-weight: 700;
+  }
+
+  .compositing-note {
+    padding: 8px 16px;
+    background: #fffbf0;
+    border-bottom: 1px solid #D3D1C7;
+    font-size: 10px;
+    color: #633806;
+    line-height: 1.5;
+  }
+
+  .compositing-note strong { font-weight: 700; }
+
+  .prompt-json {
+    padding: 16px;
+    font-family: 'Courier New', monospace;
+    font-size: 10px;
+    line-height: 1.7;
+    color: #232323;
+    white-space: pre;
+    overflow-x: auto;
+    background: #fafaf8;
+  }
+
+  .copy-all-bar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 24px;
+  }
+
+  .copy-all-btn {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #fff;
+    background: #CF1F60;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 20px;
+    cursor: pointer;
+    transition: opacity 0.15s;
+  }
+  .copy-all-btn:hover { opacity: 0.88; }
+  .copy-all-btn.copied { background: #1D9E75; }
+
+  .na-notice {
+    padding: 12px 16px;
+    background: #F1EFE8;
+    border: 1px solid #D3D1C7;
+    border-radius: 8px;
+    font-size: 11px;
+    color: #5F5E5A;
+    margin-bottom: 12px;
+  }
+</style>
+</head>
+<body>
+
+<div class="doc-header">
+  <div class="doc-title">Roper's Jewelers — May 2026 Image Prompts</div>
+  <div class="doc-sub">8 active posts · N/A posts excluded · 4:5 ratio · 2000 × 2500 px</div>
+</div>
+
+<div class="instructions">
+  <strong>How to use:</strong> For each post below, copy the JSON block, open Nano Banana or ChatGPT image generation, drag in the product file and scene file shown in the header, then paste the JSON as your prompt. Approved images go into <strong>/MAY_2026/ready/</strong>
+</div>
+
+<div class="copy-all-bar">
+  <button class="copy-all-btn" onclick="copyAll(this)">Copy All Prompts</button>
+</div>
+
+<!-- ── wk1p1 ── -->
+<div class="prompt-block" data-ref="wk1p1">
+  <div class="prompt-header">
+    <div class="prompt-meta">
+      <span class="prompt-ref">wk1p1</span>
+      <span class="prompt-title">Heirloom-Inspired Pieces for Mom</span>
+      <span class="workflow-pill">Workflow A</span>
+    </div>
+    <button class="copy-prompt-btn" onclick="copyPrompt('wk1p1', this)">Copy JSON</button>
+  </div>
+  <div class="file-refs">
+    <div class="file-ref-item"><span class="file-ref-label">Product</span><span class="file-ref-name">product_wk1p1.jpg</span></div>
+    <div class="file-ref-item"><span class="file-ref-label">Scene</span><span class="file-ref-name">scene_wk1p1.jpg</span></div>
+  </div>
+  <div class="compositing-note"><strong>Intent:</strong> Place product naturally into the scene. Keep finish, proportions, and chain detail faithful to reference.</div>
+<pre class="prompt-json" id="json-wk1p1">{
+  "id": "wk1p1",
+  "post_title": "Heirloom-Inspired Pieces for Mom",
+  "ratio": "4:5",
+  "min_size_px": {
+    "width": 2000,
+    "height": 2500
+  },
+  "image_type": "product-in-styled-scene",
+  "reference_assets": {
+    "product_reference_required": true,
+    "reference_role": "Use provided reference image as the source of truth for product design, proportions, materials, finish, and functional configuration.",
+    "must_match": [
+      "overall product silhouette",
+      "product proportions",
+      "finish color and material tone",
+      "functional configuration",
+      "visible structural details"
+    ]
+  },
+  "prompt": {
+    "primary_objective": "Present a classic fine jewelry piece as an heirloom-worthy Mother's Day gift — warm, timeless, quietly premium.",
+    "subject": "A classic diamond pendant on a slim gold chain, hero product of the composition.",
+    "scene_structure": {
+      "format": "single scene or multi-panel composite",
+      "panel_count": 1,
+      "panel_layout": "single frame",
+      "camera_consistency": "If using multiple panels, keep same room shell, same camera angle, same lens feel, same lighting direction, same architecture, and same product proportions across all panels.",
+      "narrative_flow": "Describe sequence only if multi-state or multi-panel."
+    },
+    "composition": {
+      "framing": "tight overhead still-life, product centered with generous negative space",
+      "focus": "pendant and chain crisp, surface texture softly defocused",
+      "crop_behavior": "Designed natively for 4:5 composition, not a cropped scene.",
+      "balance": "Clean, intentional composition with strong visual clarity at Instagram feed size."
+    },
+    "environment": {
+      "location_type": "refined interior still-life surface",
+      "interior_style": "warm minimalist — cream linen, soft stone, or brushed gold tray",
+      "architecture": "simple believable architecture with clean lines",
+      "walls": "out of frame or softly out of focus",
+      "flooring": "realistic flooring appropriate to scene",
+      "decor": "minimal, tasteful, restrained, no clutter"
+    },
+    "lighting": {
+      "type": "soft natural daylight",
+      "quality": "bright, even, realistic, premium, controlled highlights, soft shadows",
+      "mood": "clean, inviting, believable"
+    },
+    "camera": {
+      "shot_type": "overhead close-up still-life",
+      "lens_equivalent": "35mm to 50mm full-frame equivalent for interiors, adjust only if needed for product close-up",
+      "height": "eye-level unless otherwise needed",
+      "look": "photoreal, polished, believable, premium editorial realism"
+    },
+    "styling": {
+      "overall_mood": "warm, heirloom, quietly celebratory",
+      "color_palette": "cream, soft gold, warm neutrals, hints of champagne",
+      "product_presentation": "hero product should feel integrated, premium, and believable",
+      "props": [
+        "only include props that support the post message",
+        "keep props realistic and minimal"
+      ]
+    },
+    "people": {
+      "include_people": false,
+      "guidance": "If people are used, they should look natural, casually polished, realistic, and not pose directly for camera. Expressions should feel neutral, confident, or gently pleasant, never exaggerated."
+    },
+    "brand_fit": {
+      "tone": "warm, polished, approachable — knowledgeable friend, not salesy",
+      "feed_readability": "image must communicate clearly at mobile feed size",
+      "visual_system": "polished photoreal fine jewelry editorial — premium hometown jeweler"
+    },
+    "quality_targets": {
+      "realism": "high photorealism",
+      "product_accuracy": "very high",
+      "material_accuracy": "high",
+      "spatial_consistency": "high",
+      "instagram_readability": "high"
+    },
+    "text_overlay": {
+      "include_text_in_image": false,
+      "reserve_negative_space": false,
+      "negative_space_location": "none unless specified"
+    },
+    "negative_prompt": [
+      "no product redesign",
+      "no altered product proportions",
+      "no changed finish or material",
+      "no warped geometry",
+      "no floating objects",
+      "no distorted perspective",
+      "no extreme wide-angle distortion",
+      "no fake text",
+      "no logos",
+      "no clutter",
+      "no over-styled decor",
+      "no cheap stock-photo look",
+      "no heavy CGI look",
+      "no overexposed highlights",
+      "no muddy shadows",
+      "no inconsistent product details",
+      "no random objects unrelated to the post concept"
+    ]
+  }
+}</pre>
+</div>
+
+<!-- ── wk1p2 ── -->
+<div class="prompt-block" data-ref="wk1p2">
+  <div class="prompt-header">
+    <div class="prompt-meta">
+      <span class="prompt-ref">wk1p2</span>
+      <span class="prompt-title">Gifting Something That Lasts</span>
+      <span class="workflow-pill">Workflow D</span>
+    </div>
+    <button class="copy-prompt-btn" onclick="copyPrompt('wk1p2', this)">Copy JSON</button>
+  </div>
+  <div class="file-refs">
+    <div class="file-ref-item"><span class="file-ref-label">Product</span><span class="file-ref-name">N/A</span></div>
+    <div class="file-ref-item"><span class="file-ref-label">Scene</span><span class="file-ref-name">scene_wk1p2.jpg</span></div>
+  </div>
+  <div class="compositing-note"><strong>Intent:</strong> Full scene built from scratch — no specific product featured, mood-led composition.</div>
+<pre class="prompt-json" id="json-wk1p2">{
+  "id": "wk1p2",
+  "post_title": "Gifting Something That Lasts",
+  "ratio": "4:5",
+  "min_size_px": {
+    "width": 2000,
+    "height": 2500
+  },
+  "image_type": "full-scene-built",
+  "reference_assets": {
+    "product_reference_required": false,
+    "reference_role": "No specific product required. Use scene reference only for mood, lighting, and composition guidance.",
+    "must_match": [
+      "overall mood and color palette from scene reference",
+      "lighting quality and direction",
+      "composition balance"
+    ]
+  },
+  "prompt": {
+    "primary_objective": "Capture the quiet, personal moment of giving a meaningful Mother's Day gift — emotional, intimate, not staged.",
+    "subject": "A small velvet or linen-covered jewelry box, slightly open, resting on a soft surface — suggesting the moment just before or after it's opened.",
+    "scene_structure": {
+      "format": "single scene or multi-panel composite",
+      "panel_count": 1,
+      "panel_layout": "single frame",
+      "camera_consistency": "If using multiple panels, keep same room shell, same camera angle, same lens feel, same lighting direction, same architecture, and same product proportions across all panels.",
+      "narrative_flow": "Describe sequence only if multi-state or multi-panel."
+    },
+    "composition": {
+      "framing": "close, intimate — box off-center, soft negative space around it",
+      "focus": "box crisp, surroundings gently softened",
+      "crop_behavior": "Designed natively for 4:5 composition, not a cropped scene.",
+      "balance": "Clean, intentional composition with strong visual clarity at Instagram feed size."
+    },
+    "environment": {
+      "location_type": "home interior surface — kitchen table or quiet corner",
+      "interior_style": "warm domestic — soft linen tablecloth, morning light, a blurred bouquet or cup in the background",
+      "architecture": "simple believable architecture with clean lines",
+      "walls": "soft out-of-focus background, neutral tones",
+      "flooring": "realistic flooring appropriate to scene",
+      "decor": "minimal, tasteful, restrained, no clutter"
+    },
+    "lighting": {
+      "type": "soft natural daylight",
+      "quality": "bright, even, realistic, premium, controlled highlights, soft shadows",
+      "mood": "clean, inviting, believable"
+    },
+    "camera": {
+      "shot_type": "close-up, slightly elevated angle",
+      "lens_equivalent": "35mm to 50mm full-frame equivalent for interiors, adjust only if needed for product close-up",
+      "height": "eye-level unless otherwise needed",
+      "look": "photoreal, polished, believable, premium editorial realism"
+    },
+    "styling": {
+      "overall_mood": "tender, quiet, heartfelt",
+      "color_palette": "cream, soft peach, warm neutrals, muted gold",
+      "product_presentation": "no hero product — the box itself carries the emotional weight",
+      "props": [
+        "only include props that support the post message",
+        "keep props realistic and minimal"
+      ]
+    },
+    "people": {
+      "include_people": false,
+      "guidance": "If people are used, they should look natural, casually polished, realistic, and not pose directly for camera. Expressions should feel neutral, confident, or gently pleasant, never exaggerated."
+    },
+    "brand_fit": {
+      "tone": "warm, polished, approachable — knowledgeable friend, not salesy",
+      "feed_readability": "image must communicate clearly at mobile feed size",
+      "visual_system": "polished photoreal fine jewelry editorial — premium hometown jeweler"
+    },
+    "quality_targets": {
+      "realism": "high photorealism",
+      "product_accuracy": "very high",
+      "material_accuracy": "high",
+      "spatial_consistency": "high",
+      "instagram_readability": "high"
+    },
+    "text_overlay": {
+      "include_text_in_image": false,
+      "reserve_negative_space": false,
+      "negative_space_location": "none unless specified"
+    },
+    "negative_prompt": [
+      "no product redesign",
+      "no altered product proportions",
+      "no changed finish or material",
+      "no warped geometry",
+      "no floating objects",
+      "no distorted perspective",
+      "no extreme wide-angle distortion",
+      "no fake text",
+      "no logos",
+      "no clutter",
+      "no over-styled decor",
+      "no cheap stock-photo look",
+      "no heavy CGI look",
+      "no overexposed highlights",
+      "no muddy shadows",
+      "no inconsistent product details",
+      "no random objects unrelated to the post concept"
+    ]
+  }
+}</pre>
+</div>
+
+<!-- ── wk2p2 ── -->
+<div class="prompt-block" data-ref="wk2p2">
+  <div class="prompt-header">
+    <div class="prompt-meta">
+      <span class="prompt-ref">wk2p2</span>
+      <span class="prompt-title">Staff Pick — Peridot & Diamond Drop Earrings</span>
+      <span class="workflow-pill">Workflow A</span>
+    </div>
+    <button class="copy-prompt-btn" onclick="copyPrompt('wk2p2', this)">Copy JSON</button>
+  </div>
+  <div class="file-refs">
+    <div class="file-ref-item"><span class="file-ref-label">Product</span><span class="file-ref-name">product_wk2p2.jpg</span></div>
+    <div class="file-ref-item"><span class="file-ref-label">Scene</span><span class="file-ref-name">scene_wk2p2.jpg</span></div>
+  </div>
+  <div class="compositing-note"><strong>Intent:</strong> Place earrings into scene with accurate peridot color, diamond clarity, and drop proportions per reference.</div>
+<pre class="prompt-json" id="json-wk2p2">{
+  "id": "wk2p2",
+  "post_title": "Peridot & Diamond Drop Earrings",
+  "ratio": "4:5",
+  "min_size_px": {
+    "width": 2000,
+    "height": 2500
+  },
+  "image_type": "product-in-styled-scene",
+  "reference_assets": {
+    "product_reference_required": true,
+    "reference_role": "Use provided reference image as the source of truth for product design, proportions, materials, finish, and functional configuration.",
+    "must_match": [
+      "overall product silhouette",
+      "product proportions",
+      "finish color and material tone",
+      "functional configuration",
+      "visible structural details"
+    ]
+  },
+  "prompt": {
+    "primary_objective": "Present peridot and diamond drop earrings as a refined, confident staff pick — daylight realism, clean styling.",
+    "subject": "Peridot and diamond drop earrings displayed side by side as a hero still-life.",
+    "scene_structure": {
+      "format": "single scene or multi-panel composite",
+      "panel_count": 1,
+      "panel_layout": "single frame",
+      "camera_consistency": "If using multiple panels, keep same room shell, same camera angle, same lens feel, same lighting direction, same architecture, and same product proportions across all panels.",
+      "narrative_flow": "Describe sequence only if multi-state or multi-panel."
+    },
+    "composition": {
+      "framing": "tight overhead or near-eye-level still-life, earrings balanced with generous negative space",
+      "focus": "peridot stones and diamond accents crisp; surface softly defocused",
+      "crop_behavior": "Designed natively for 4:5 composition, not a cropped scene.",
+      "balance": "Clean, intentional composition with strong visual clarity at Instagram feed size."
+    },
+    "environment": {
+      "location_type": "refined interior still-life surface",
+      "interior_style": "clean and light — cream linen, soft marble, or pale stone",
+      "architecture": "simple believable architecture with clean lines",
+      "walls": "out of frame or softly out of focus",
+      "flooring": "realistic flooring appropriate to scene",
+      "decor": "minimal, tasteful, restrained, no clutter"
+    },
+    "lighting": {
+      "type": "soft natural daylight",
+      "quality": "bright, even, realistic, premium, controlled highlights, soft shadows",
+      "mood": "clean, inviting, believable"
+    },
+    "camera": {
+      "shot_type": "overhead close-up still-life",
+      "lens_equivalent": "35mm to 50mm full-frame equivalent for interiors, adjust only if needed for product close-up",
+      "height": "eye-level unless otherwise needed",
+      "look": "photoreal, polished, believable, premium editorial realism"
+    },
+    "styling": {
+      "overall_mood": "refined, bright, confidently feminine",
+      "color_palette": "cream, soft white, peridot green, diamond sparkle, warm neutrals",
+      "product_presentation": "hero product should feel integrated, premium, and believable",
+      "props": [
+        "only include props that support the post message",
+        "keep props realistic and minimal"
+      ]
+    },
+    "people": {
+      "include_people": false,
+      "guidance": "If people are used, they should look natural, casually polished, realistic, and not pose directly for camera. Expressions should feel neutral, confident, or gently pleasant, never exaggerated."
+    },
+    "brand_fit": {
+      "tone": "warm, polished, approachable — knowledgeable friend, not salesy",
+      "feed_readability": "image must communicate clearly at mobile feed size",
+      "visual_system": "polished photoreal fine jewelry editorial — premium hometown jeweler"
+    },
+    "quality_targets": {
+      "realism": "high photorealism",
+      "product_accuracy": "very high",
+      "material_accuracy": "high",
+      "spatial_consistency": "high",
+      "instagram_readability": "high"
+    },
+    "text_overlay": {
+      "include_text_in_image": false,
+      "reserve_negative_space": false,
+      "negative_space_location": "none unless specified"
+    },
+    "negative_prompt": [
+      "no product redesign",
+      "no altered product proportions",
+      "no changed finish or material",
+      "no warped geometry",
+      "no floating objects",
+      "no distorted perspective",
+      "no extreme wide-angle distortion",
+      "no fake text",
+      "no logos",
+      "no clutter",
+      "no over-styled decor",
+      "no cheap stock-photo look",
+      "no heavy CGI look",
+      "no overexposed highlights",
+      "no muddy shadows",
+      "no inconsistent product details",
+      "no random objects unrelated to the post concept"
+    ]
+  }
+}</pre>
+</div>
+
+<!-- ── wk2p3 ── -->
+<div class="prompt-block" data-ref="wk2p3">
+  <div class="prompt-header">
+    <div class="prompt-meta">
+      <span class="prompt-ref">wk2p3</span>
+      <span class="prompt-title">Lashbrook Feature — Gibeon Meteorite & Cobalt Chrome</span>
+      <span class="workflow-pill">Workflow A</span>
+    </div>
+    <button class="copy-prompt-btn" onclick="copyPrompt('wk2p3', this)">Copy JSON</button>
+  </div>
+  <div class="file-refs">
+    <div class="file-ref-item"><span class="file-ref-label">Product</span><span class="file-ref-name">product_wk2p3.jpg</span></div>
+    <div class="file-ref-item"><span class="file-ref-label">Scene</span><span class="file-ref-name">scene_wk2p3.jpg</span></div>
+  </div>
+  <div class="compositing-note"><strong>Intent:</strong> Preserve Gibeon meteorite etched pattern, cobalt chrome color, and hardwood sleeve exactly as shown in reference.</div>
+<pre class="prompt-json" id="json-wk2p3">{
+  "id": "wk2p3",
+  "post_title": "Lashbrook Gibeon Meteorite Cobalt Chrome Band",
+  "ratio": "4:5",
+  "min_size_px": {
+    "width": 2000,
+    "height": 2500
+  },
+  "image_type": "product-in-styled-scene",
+  "reference_assets": {
+    "product_reference_required": true,
+    "reference_role": "Use provided reference image as the source of truth for product design, proportions, materials, finish, and functional configuration.",
+    "must_match": [
+      "overall product silhouette",
+      "product proportions",
+      "finish color and material tone",
+      "functional configuration",
+      "visible structural details",
+      "Gibeon meteorite etched pattern",
+      "hardwood sleeve grain and color"
+    ]
+  },
+  "prompt": {
+    "primary_objective": "Present the Lashbrook Gibeon meteorite cobalt chrome band as a bold, modern, story-rich men's ring — confident and editorial.",
+    "subject": "Lashbrook men's wedding band — Gibeon meteorite inlay in cobalt chrome with interior hardwood sleeve, hero product of the composition.",
+    "scene_structure": {
+      "format": "single scene or multi-panel composite",
+      "panel_count": 1,
+      "panel_layout": "single frame",
+      "camera_consistency": "If using multiple panels, keep same room shell, same camera angle, same lens feel, same lighting direction, same architecture, and same product proportions across all panels.",
+      "narrative_flow": "Describe sequence only if multi-state or multi-panel."
+    },
+    "composition": {
+      "framing": "tight still-life, ring angled to reveal meteorite surface pattern and hardwood interior",
+      "focus": "meteorite texture and cobalt chrome finish sharp; background softly defocused",
+      "crop_behavior": "Designed natively for 4:5 composition, not a cropped scene.",
+      "balance": "Clean, intentional composition with strong visual clarity at Instagram feed size."
+    },
+    "environment": {
+      "location_type": "dark textural interior still-life surface",
+      "interior_style": "masculine and editorial — slate, aged walnut, or dark linen",
+      "architecture": "simple believable architecture with clean lines",
+      "walls": "out of frame or softly out of focus",
+      "flooring": "realistic flooring appropriate to scene",
+      "decor": "minimal, tasteful, restrained, no clutter"
+    },
+    "lighting": {
+      "type": "soft natural daylight with directional side light",
+      "quality": "bright, even, realistic, premium, controlled highlights, soft shadows",
+      "mood": "clean, inviting, believable"
+    },
+    "camera": {
+      "shot_type": "close-up three-quarter angle to show meteorite pattern and sleeve",
+      "lens_equivalent": "35mm to 50mm full-frame equivalent for interiors, adjust only if needed for product close-up",
+      "height": "eye-level unless otherwise needed",
+      "look": "photoreal, polished, believable, premium editorial realism"
+    },
+    "styling": {
+      "overall_mood": "bold, modern, confident — story-rich",
+      "color_palette": "charcoal, slate, warm walnut, cool silver, deep neutrals",
+      "product_presentation": "hero product should feel integrated, premium, and believable",
+      "props": [
+        "only include props that support the post message",
+        "keep props realistic and minimal"
+      ]
+    },
+    "people": {
+      "include_people": false,
+      "guidance": "If people are used, they should look natural, casually polished, realistic, and not pose directly for camera. Expressions should feel neutral, confident, or gently pleasant, never exaggerated."
+    },
+    "brand_fit": {
+      "tone": "bold, modern, confident — for someone who wants a ring that tells a story without saying a word",
+      "feed_readability": "image must communicate clearly at mobile feed size",
+      "visual_system": "polished photoreal fine jewelry editorial — premium hometown jeweler"
+    },
+    "quality_targets": {
+      "realism": "high photorealism",
+      "product_accuracy": "very high",
+      "material_accuracy": "high",
+      "spatial_consistency": "high",
+      "instagram_readability": "high"
+    },
+    "text_overlay": {
+      "include_text_in_image": false,
+      "reserve_negative_space": false,
+      "negative_space_location": "none unless specified"
+    },
+    "negative_prompt": [
+      "no product redesign",
+      "no altered product proportions",
+      "no changed finish or material",
+      "no warped geometry",
+      "no floating objects",
+      "no distorted perspective",
+      "no extreme wide-angle distortion",
+      "no fake text",
+      "no logos",
+      "no clutter",
+      "no over-styled decor",
+      "no cheap stock-photo look",
+      "no heavy CGI look",
+      "no overexposed highlights",
+      "no muddy shadows",
+      "no inconsistent product details",
+      "no random objects unrelated to the post concept"
+    ]
+  }
+}</pre>
+</div>
+
+<!-- ── wk3p2 ── -->
+<div class="prompt-block" data-ref="wk3p2">
+  <div class="prompt-header">
+    <div class="prompt-meta">
+      <span class="prompt-ref">wk3p2</span>
+      <span class="prompt-title">Celebrating the Graduate</span>
+      <span class="workflow-pill">Workflow D</span>
+    </div>
+    <button class="copy-prompt-btn" onclick="copyPrompt('wk3p2', this)">Copy JSON</button>
+  </div>
+  <div class="file-refs">
+    <div class="file-ref-item"><span class="file-ref-label">Product</span><span class="file-ref-name">N/A</span></div>
+    <div class="file-ref-item"><span class="file-ref-label">Scene</span><span class="file-ref-name">scene_wk3p2.jpg</span></div>
+  </div>
+  <div class="compositing-note"><strong>Intent:</strong> Full scene built from scratch — no specific product, clean mood-led composition.</div>
+<pre class="prompt-json" id="json-wk3p2">{
+  "id": "wk3p2",
+  "post_title": "Celebrating the Graduate",
+  "ratio": "4:5",
+  "min_size_px": {
+    "width": 2000,
+    "height": 2500
+  },
+  "image_type": "full-scene-built",
+  "reference_assets": {
+    "product_reference_required": false,
+    "reference_role": "No specific product required. Use scene reference only for mood, lighting, and composition guidance.",
+    "must_match": [
+      "overall mood and color palette from scene reference",
+      "lighting quality and direction",
+      "composition balance"
+    ]
+  },
+  "prompt": {
+    "primary_objective": "Evoke a graduation gifting moment — celebratory but subtle, quietly meaningful, not costume-y.",
+    "subject": "A small velvet pouch or slim gift box on a soft neutral background, with a subtle graduation cue — a folded honor cord, a tassel, or rolled ribbon resting nearby.",
+    "scene_structure": {
+      "format": "single scene or multi-panel composite",
+      "panel_count": 1,
+      "panel_layout": "single frame",
+      "camera_consistency": "If using multiple panels, keep same room shell, same camera angle, same lens feel, same lighting direction, same architecture, and same product proportions across all panels.",
+      "narrative_flow": "Describe sequence only if multi-state or multi-panel."
+    },
+    "composition": {
+      "framing": "overhead or near-overhead still-life, box off-center, graduation cue as quiet supporting element",
+      "focus": "gift box and cue crisp, background softly defocused",
+      "crop_behavior": "Designed natively for 4:5 composition, not a cropped scene.",
+      "balance": "Clean, intentional composition with strong visual clarity at Instagram feed size."
+    },
+    "environment": {
+      "location_type": "clean interior still-life surface",
+      "interior_style": "neutral and modern — cream linen, light stone, or pale wood",
+      "architecture": "simple believable architecture with clean lines",
+      "walls": "out of frame or softly out of focus",
+      "flooring": "realistic flooring appropriate to scene",
+      "decor": "minimal, tasteful, restrained, no clutter"
+    },
+    "lighting": {
+      "type": "soft natural daylight",
+      "quality": "bright, even, realistic, premium, controlled highlights, soft shadows",
+      "mood": "clean, inviting, believable"
+    },
+    "camera": {
+      "shot_type": "overhead close-up still-life",
+      "lens_equivalent": "35mm to 50mm full-frame equivalent for interiors, adjust only if needed for product close-up",
+      "height": "eye-level unless otherwise needed",
+      "look": "photoreal, polished, believable, premium editorial realism"
+    },
+    "styling": {
+      "overall_mood": "proud, celebratory, quietly meaningful",
+      "color_palette": "cream, soft neutrals, muted gold, a single richer accent from the cue",
+      "product_presentation": "no hero product — the gift box and graduation cue carry the message",
+      "props": [
+        "only include props that support the post message",
+        "keep props realistic and minimal"
+      ]
+    },
+    "people": {
+      "include_people": false,
+      "guidance": "If people are used, they should look natural, casually polished, realistic, and not pose directly for camera. Expressions should feel neutral, confident, or gently pleasant, never exaggerated."
+    },
+    "brand_fit": {
+      "tone": "warm, polished, approachable — knowledgeable friend, not salesy",
+      "feed_readability": "image must communicate clearly at mobile feed size",
+      "visual_system": "polished photoreal fine jewelry editorial — premium hometown jeweler"
+    },
+    "quality_targets": {
+      "realism": "high photorealism",
+      "product_accuracy": "very high",
+      "material_accuracy": "high",
+      "spatial_consistency": "high",
+      "instagram_readability": "high"
+    },
+    "text_overlay": {
+      "include_text_in_image": false,
+      "reserve_negative_space": false,
+      "negative_space_location": "none unless specified"
+    },
+    "negative_prompt": [
+      "no product redesign",
+      "no altered product proportions",
+      "no changed finish or material",
+      "no warped geometry",
+      "no floating objects",
+      "no distorted perspective",
+      "no extreme wide-angle distortion",
+      "no fake text",
+      "no logos",
+      "no clutter",
+      "no over-styled decor",
+      "no cheap stock-photo look",
+      "no heavy CGI look",
+      "no overexposed highlights",
+      "no muddy shadows",
+      "no inconsistent product details",
+      "no random objects unrelated to the post concept"
+    ]
+  }
+}</pre>
+</div>
+
+<!-- ── wk3p3 ── -->
+<div class="prompt-block" data-ref="wk3p3">
+  <div class="prompt-header">
+    <div class="prompt-meta">
+      <span class="prompt-ref">wk3p3</span>
+      <span class="prompt-title">Product Spotlight — Oval Peridot Ring</span>
+      <span class="workflow-pill">Workflow A</span>
+    </div>
+    <button class="copy-prompt-btn" onclick="copyPrompt('wk3p3', this)">Copy JSON</button>
+  </div>
+  <div class="file-refs">
+    <div class="file-ref-item"><span class="file-ref-label">Product</span><span class="file-ref-name">product_wk3p3.jpg</span></div>
+    <div class="file-ref-item"><span class="file-ref-label">Scene</span><span class="file-ref-name">scene_wk3p3.jpg</span></div>
+  </div>
+  <div class="compositing-note"><strong>Intent:</strong> Preserve peridot color saturation, oval cut geometry, and setting detail exactly as shown in reference.</div>
+<pre class="prompt-json" id="json-wk3p3">{
+  "id": "wk3p3",
+  "post_title": "Oval Peridot Ring",
+  "ratio": "4:5",
+  "min_size_px": {
+    "width": 2000,
+    "height": 2500
+  },
+  "image_type": "product-in-styled-scene",
+  "reference_assets": {
+    "product_reference_required": true,
+    "reference_role": "Use provided reference image as the source of truth for product design, proportions, materials, finish, and functional configuration.",
+    "must_match": [
+      "overall product silhouette",
+      "product proportions",
+      "finish color and material tone",
+      "functional configuration",
+      "visible structural details",
+      "peridot oval cut geometry and saturation"
+    ]
+  },
+  "prompt": {
+    "primary_objective": "Present the oval peridot ring as a confident, bright statement piece for spring into summer — clean, refined, sunlit.",
+    "subject": "Oval peridot ring, hero product of the composition.",
+    "scene_structure": {
+      "format": "single scene or multi-panel composite",
+      "panel_count": 1,
+      "panel_layout": "single frame",
+      "camera_consistency": "If using multiple panels, keep same room shell, same camera angle, same lens feel, same lighting direction, same architecture, and same product proportions across all panels.",
+      "narrative_flow": "Describe sequence only if multi-state or multi-panel."
+    },
+    "composition": {
+      "framing": "tight still-life, ring angled to catch light across the peridot",
+      "focus": "peridot stone and setting crisp; surface softly defocused",
+      "crop_behavior": "Designed natively for 4:5 composition, not a cropped scene.",
+      "balance": "Clean, intentional composition with strong visual clarity at Instagram feed size."
+    },
+    "environment": {
+      "location_type": "refined interior still-life surface",
+      "interior_style": "clean and bright — cream linen, soft stone, or brushed gold tray",
+      "architecture": "simple believable architecture with clean lines",
+      "walls": "out of frame or softly out of focus",
+      "flooring": "realistic flooring appropriate to scene",
+      "decor": "minimal, tasteful, restrained, no clutter"
+    },
+    "lighting": {
+      "type": "soft natural daylight with a sunlight-style highlight",
+      "quality": "bright, even, realistic, premium, controlled highlights, soft shadows",
+      "mood": "clean, inviting, believable"
+    },
+    "camera": {
+      "shot_type": "close-up three-quarter still-life",
+      "lens_equivalent": "35mm to 50mm full-frame equivalent for interiors, adjust only if needed for product close-up",
+      "height": "eye-level unless otherwise needed",
+      "look": "photoreal, polished, believable, premium editorial realism"
+    },
+    "styling": {
+      "overall_mood": "bright, confident, spring into summer",
+      "color_palette": "cream, soft white, vivid peridot green, warm gold accents",
+      "product_presentation": "hero product should feel integrated, premium, and believable",
+      "props": [
+        "only include props that support the post message",
+        "keep props realistic and minimal"
+      ]
+    },
+    "people": {
+      "include_people": false,
+      "guidance": "If people are used, they should look natural, casually polished, realistic, and not pose directly for camera. Expressions should feel neutral, confident, or gently pleasant, never exaggerated."
+    },
+    "brand_fit": {
+      "tone": "warm, polished, approachable — knowledgeable friend, not salesy",
+      "feed_readability": "image must communicate clearly at mobile feed size",
+      "visual_system": "polished photoreal fine jewelry editorial — premium hometown jeweler"
+    },
+    "quality_targets": {
+      "realism": "high photorealism",
+      "product_accuracy": "very high",
+      "material_accuracy": "high",
+      "spatial_consistency": "high",
+      "instagram_readability": "high"
+    },
+    "text_overlay": {
+      "include_text_in_image": false,
+      "reserve_negative_space": false,
+      "negative_space_location": "none unless specified"
+    },
+    "negative_prompt": [
+      "no product redesign",
+      "no altered product proportions",
+      "no changed finish or material",
+      "no warped geometry",
+      "no floating objects",
+      "no distorted perspective",
+      "no extreme wide-angle distortion",
+      "no fake text",
+      "no logos",
+      "no clutter",
+      "no over-styled decor",
+      "no cheap stock-photo look",
+      "no heavy CGI look",
+      "no overexposed highlights",
+      "no muddy shadows",
+      "no inconsistent product details",
+      "no random objects unrelated to the post concept"
+    ]
+  }
+}</pre>
+</div>
+
+<!-- ── wk4p2 ── -->
+<div class="prompt-block" data-ref="wk4p2">
+  <div class="prompt-header">
+    <div class="prompt-meta">
+      <span class="prompt-ref">wk4p2</span>
+      <span class="prompt-title">Product Spotlight — Pear Sapphire Ring</span>
+      <span class="workflow-pill">Workflow A</span>
+    </div>
+    <button class="copy-prompt-btn" onclick="copyPrompt('wk4p2', this)">Copy JSON</button>
+  </div>
+  <div class="file-refs">
+    <div class="file-ref-item"><span class="file-ref-label">Product</span><span class="file-ref-name">product_wk4p2.jpg</span></div>
+    <div class="file-ref-item"><span class="file-ref-label">Scene</span><span class="file-ref-name">scene_wk4p2.jpg</span></div>
+  </div>
+  <div class="compositing-note"><strong>Intent:</strong> Preserve sapphire blue saturation, pear cut geometry, and setting detail exactly as shown in reference.</div>
+<pre class="prompt-json" id="json-wk4p2">{
+  "id": "wk4p2",
+  "post_title": "Pear Sapphire Ring",
+  "ratio": "4:5",
+  "min_size_px": {
+    "width": 2000,
+    "height": 2500
+  },
+  "image_type": "product-in-styled-scene",
+  "reference_assets": {
+    "product_reference_required": true,
+    "reference_role": "Use provided reference image as the source of truth for product design, proportions, materials, finish, and functional configuration.",
+    "must_match": [
+      "overall product silhouette",
+      "product proportions",
+      "finish color and material tone",
+      "functional configuration",
+      "visible structural details",
+      "sapphire blue saturation and pear cut geometry"
+    ]
+  },
+  "prompt": {
+    "primary_objective": "Present the pear sapphire ring as a refined, classic-meets-modern statement — editorial, daylight, clean.",
+    "subject": "Pear-cut sapphire ring, hero product of the composition.",
+    "scene_structure": {
+      "format": "single scene or multi-panel composite",
+      "panel_count": 1,
+      "panel_layout": "single frame",
+      "camera_consistency": "If using multiple panels, keep same room shell, same camera angle, same lens feel, same lighting direction, same architecture, and same product proportions across all panels.",
+      "narrative_flow": "Describe sequence only if multi-state or multi-panel."
+    },
+    "composition": {
+      "framing": "tight still-life, ring angled to show pear cut silhouette and sapphire depth",
+      "focus": "sapphire stone and setting crisp; surface softly defocused",
+      "crop_behavior": "Designed natively for 4:5 composition, not a cropped scene.",
+      "balance": "Clean, intentional composition with strong visual clarity at Instagram feed size."
+    },
+    "environment": {
+      "location_type": "refined interior still-life surface",
+      "interior_style": "cool neutral — light marble, pale stone, or crisp linen",
+      "architecture": "simple believable architecture with clean lines",
+      "walls": "out of frame or softly out of focus",
+      "flooring": "realistic flooring appropriate to scene",
+      "decor": "minimal, tasteful, restrained, no clutter"
+    },
+    "lighting": {
+      "type": "soft natural daylight",
+      "quality": "bright, even, realistic, premium, controlled highlights, soft shadows",
+      "mood": "clean, inviting, believable"
+    },
+    "camera": {
+      "shot_type": "close-up three-quarter still-life",
+      "lens_equivalent": "35mm to 50mm full-frame equivalent for interiors, adjust only if needed for product close-up",
+      "height": "eye-level unless otherwise needed",
+      "look": "photoreal, polished, believable, premium editorial realism"
+    },
+    "styling": {
+      "overall_mood": "refined, classic-meets-modern, confident",
+      "color_palette": "cool neutrals, pale stone, deep sapphire blue, soft silver",
+      "product_presentation": "hero product should feel integrated, premium, and believable",
+      "props": [
+        "only include props that support the post message",
+        "keep props realistic and minimal"
+      ]
+    },
+    "people": {
+      "include_people": false,
+      "guidance": "If people are used, they should look natural, casually polished, realistic, and not pose directly for camera. Expressions should feel neutral, confident, or gently pleasant, never exaggerated."
+    },
+    "brand_fit": {
+      "tone": "warm, polished, approachable — knowledgeable friend, not salesy",
+      "feed_readability": "image must communicate clearly at mobile feed size",
+      "visual_system": "polished photoreal fine jewelry editorial — premium hometown jeweler"
+    },
+    "quality_targets": {
+      "realism": "high photorealism",
+      "product_accuracy": "very high",
+      "material_accuracy": "high",
+      "spatial_consistency": "high",
+      "instagram_readability": "high"
+    },
+    "text_overlay": {
+      "include_text_in_image": false,
+      "reserve_negative_space": false,
+      "negative_space_location": "none unless specified"
+    },
+    "negative_prompt": [
+      "no product redesign",
+      "no altered product proportions",
+      "no changed finish or material",
+      "no warped geometry",
+      "no floating objects",
+      "no distorted perspective",
+      "no extreme wide-angle distortion",
+      "no fake text",
+      "no logos",
+      "no clutter",
+      "no over-styled decor",
+      "no cheap stock-photo look",
+      "no heavy CGI look",
+      "no overexposed highlights",
+      "no muddy shadows",
+      "no inconsistent product details",
+      "no random objects unrelated to the post concept"
+    ]
+  }
+}</pre>
+</div>
+
+<!-- ── wk4p3 ── -->
+<div class="prompt-block" data-ref="wk4p3">
+  <div class="prompt-header">
+    <div class="prompt-meta">
+      <span class="prompt-ref">wk4p3</span>
+      <span class="prompt-title">Lifestyle — The Art of Layering</span>
+      <span class="workflow-pill">Workflow B</span>
+    </div>
+    <button class="copy-prompt-btn" onclick="copyPrompt('wk4p3', this)">Copy JSON</button>
+  </div>
+  <div class="file-refs">
+    <div class="file-ref-item"><span class="file-ref-label">Product</span><span class="file-ref-name">product_wk4p3.jpg</span></div>
+    <div class="file-ref-item"><span class="file-ref-label">Scene</span><span class="file-ref-name">scene_wk4p3.jpg</span></div>
+  </div>
+  <div class="compositing-note"><strong>Intent:</strong> Place layered chains naturally on model's neckline — keep chain proportions, metal tones, and any featured piece accurate to reference.</div>
+<pre class="prompt-json" id="json-wk4p3">{
+  "id": "wk4p3",
+  "post_title": "The Art of Layering",
+  "ratio": "4:5",
+  "min_size_px": {
+    "width": 2000,
+    "height": 2500
+  },
+  "image_type": "product-worn-or-in-use",
+  "reference_assets": {
+    "product_reference_required": true,
+    "reference_role": "Use provided reference image as the source of truth for product design, proportions, materials, finish, and functional configuration.",
+    "must_match": [
+      "overall product silhouette",
+      "product proportions",
+      "finish color and material tone",
+      "chain link detail",
+      "mixed-metal relationship if multiple pieces"
+    ]
+  },
+  "prompt": {
+    "primary_objective": "Show delicate layered chains worn naturally — effortless summer jewelry styling, editorial but believable.",
+    "subject": "Model's neckline and collarbones wearing multiple delicate chains at staggered lengths, mixed metals (gold, silver, or rose), with one small statement piece visible.",
+    "scene_structure": {
+      "format": "single scene or multi-panel composite",
+      "panel_count": 1,
+      "panel_layout": "single frame",
+      "camera_consistency": "If using multiple panels, keep same room shell, same camera angle, same lens feel, same lighting direction, same architecture, and same product proportions across all panels.",
+      "narrative_flow": "Describe sequence only if multi-state or multi-panel."
+    },
+    "composition": {
+      "framing": "neckline crop — from collarbones to upper chest, no face visible, chains as focal subject",
+      "focus": "chains and pendant crisp against skin, background softly defocused",
+      "crop_behavior": "Designed natively for 4:5 composition, not a cropped scene.",
+      "balance": "Clean, intentional composition with strong visual clarity at Instagram feed size."
+    },
+    "environment": {
+      "location_type": "outdoor or warmly lit indoor — neutral backdrop",
+      "interior_style": "minimal, warm, summer daylight",
+      "architecture": "simple believable architecture with clean lines",
+      "walls": "softly out of focus — neutral tones, warm summer light",
+      "flooring": "realistic flooring appropriate to scene",
+      "decor": "minimal, tasteful, restrained, no clutter"
+    },
+    "lighting": {
+      "type": "soft natural daylight, warm direction",
+      "quality": "bright, even, realistic, premium, controlled highlights, soft shadows",
+      "mood": "clean, inviting, believable"
+    },
+    "camera": {
+      "shot_type": "close-up portrait crop, chest up, no face",
+      "lens_equivalent": "50mm to 85mm full-frame equivalent for flattering portrait compression",
+      "height": "eye-level unless otherwise needed",
+      "look": "photoreal, polished, believable, premium editorial realism"
+    },
+    "styling": {
+      "overall_mood": "effortless, warm, summer-ready",
+      "color_palette": "warm skin tones, soft white or cream clothing, gold and silver metal accents",
+      "product_presentation": "hero product should feel integrated, premium, and believable",
+      "props": [
+        "only include props that support the post message",
+        "keep props realistic and minimal"
+      ]
+    },
+    "people": {
+      "include_people": true,
+      "guidance": "Model shown from collarbones only — no face. Natural skin, no heavy styling. Clothing neutral (cream blouse, linen, or soft tank). Model should look natural, casually polished, realistic, and not pose directly for camera."
+    },
+    "brand_fit": {
+      "tone": "warm, polished, approachable — knowledgeable friend, not salesy",
+      "feed_readability": "image must communicate clearly at mobile feed size",
+      "visual_system": "polished photoreal fine jewelry editorial — premium hometown jeweler"
+    },
+    "quality_targets": {
+      "realism": "high photorealism",
+      "product_accuracy": "very high",
+      "material_accuracy": "high",
+      "spatial_consistency": "high",
+      "instagram_readability": "high"
+    },
+    "text_overlay": {
+      "include_text_in_image": false,
+      "reserve_negative_space": false,
+      "negative_space_location": "none unless specified"
+    },
+    "negative_prompt": [
+      "no product redesign",
+      "no altered product proportions",
+      "no changed finish or material",
+      "no warped geometry",
+      "no floating objects",
+      "no distorted perspective",
+      "no extreme wide-angle distortion",
+      "no fake text",
+      "no logos",
+      "no clutter",
+      "no over-styled decor",
+      "no cheap stock-photo look",
+      "no heavy CGI look",
+      "no overexposed highlights",
+      "no muddy shadows",
+      "no inconsistent product details",
+      "no random objects unrelated to the post concept",
+      "no visible face of model",
+      "no exaggerated poses"
+    ]
+  }
+}</pre>
+</div>
+
+<div class="na-notice">
+  <strong>N/A posts excluded from this file (no image needed):</strong><br>
+  wk1p3 — Jewelry Care Tip #5 · wk2p1 — Customer Review (Jeff M) · wk3p1 — FAQ (Custom Design) · wk4p1 — Blog Feature (Birthstone article)
+</div>
+
+<script>
+async function copyPrompt(ref, btn) {
+  const el = document.getElementById(`json-${ref}`);
+  if (!el) return;
+  try {
+    await navigator.clipboard.writeText(el.innerText);
+  } catch {
+    const ta = document.createElement('textarea');
+    ta.value = el.innerText;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+  }
+  flashBtn(btn);
+}
+
+async function copyAll(btn) {
+  const blocks = document.querySelectorAll('.prompt-json');
+  let all = '';
+  blocks.forEach((b) => {
+    const ref = b.id.replace('json-', '');
+    const title = b.closest('.prompt-block')?.querySelector('.prompt-title')?.innerText || '';
+    all += `// ${ref} — ${title}\n${b.innerText}\n\n`;
+  });
+  try {
+    await navigator.clipboard.writeText(all.trim());
+  } catch {
+    const ta = document.createElement('textarea');
+    ta.value = all.trim();
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+  }
+  flashBtn(btn);
+}
+
+function flashBtn(btn) {
+  btn.classList.add('copied');
+  const orig = btn.innerText;
+  btn.innerText = 'Copied!';
+  setTimeout(() => { btn.classList.remove('copied'); btn.innerText = orig; }, 1800);
+}
+</script>
+</body>
+</html>
